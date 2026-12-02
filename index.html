@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Crear una interficie</title>
+
+<style>
+
+body {
+    background: #ddd;
+    font-family: Arial;
+}
+
+.poster {
+    width: 500px;
+    height: 706px;
+    background: #f0eee4;
+    margin: 30px auto;
+    position: relative;
+}
+
+/* CÍRCULOS */
+
+.rosa {
+    width: 312px;
+    height: 312px;
+    background: #e77ae0;
+    border-radius: 50%;
+    position: absolute;
+    top: 80px;
+    left: 139px;
+}
+
+.rojo {
+    width: 285px;
+    height: 285px;
+    background: #f52c1d;
+    border-radius: 50%;
+    position: absolute;
+    top: 267px;
+    left: 45px;
+}
+
+.union {
+    width: 285px;
+    height: 285px;
+    background: #073c30;
+    border-radius: 50%;
+    position: absolute;
+    top: 267px;
+    left: 45px;
+    clip-path: circle(156px at 250px -173px);
+}
+
+
+/* LÍNEAS SUPERIORES */
+
+.linea {
+    position: absolute;
+    background: #073c30;
+}
+
+.l1 {
+    width: 420px;
+    height: 7px;
+    top: 162px;
+    left: 48px;
+}
+
+.l2 {
+    width: 420px;
+    height: 7px;
+    top: 195px;
+    left: 48px;
+}
+
+.l3 {
+    width: 9px;
+    height: 143px;
+    top: 95px;
+    left: 83px;
+}
+
+.l4 {
+    width: 7px;
+    height: 507px;
+    top: 66px;
+    left: 368px;
+}
+
+/* CUADRADO */
+
+.cuadrado {
+    width: 90px;
+    height: 90px;
+    border: 6px solid #073c30;
+    position: absolute;
+    top: 65px;
+    left: 368px;
+}
+
+/* BARRAS DERECHAS */
+
+.barra {
+    width: 9px;
+    background: #073c30;
+    position: absolute;
+}
+
+.barra1 {
+    height: 129px;
+    top: 400px;
+    left: 417px;
+}
+
+.barra2 {
+    height: 178px;
+    top: 367px;
+    left: 436px;
+}
+
+.barra3 {
+    height: 245px;
+    top: 327px;
+    left: 454px;
+}
+
+/* CÍRCULO INFERIOR */
+
+.inferior {
+    width: 114px;
+    height: 114px;
+    border-radius: 50%;
+    background: linear-gradient(to right, #079ac0 50%, #073c30 50%);
+    position: absolute;
+    top: 503px;
+    left: 302px;
+}
+
+/* TEXTO */
+
+.texto {
+    width: 205px;
+    height: 105px;
+    border: 3px solid #073c30;
+    padding: 8px;
+    background: #f0eee4;
+    color: #073c30;
+    position: absolute;
+    top: 476px;
+    left: 33px;
+}
+
+.texto h1 {
+    font-size: 30px;
+    margin: 0 0 10px;
+}
+
+.texto p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+    font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="poster">
+
+    <div class="rosa"></div>
+    <div class="rojo"></div>
+    <div class="union"></div>
+
+    <div class="linea l1"></div>
+    <div class="linea l2"></div>
+    <div class="linea l3"></div>
+    <div class="linea l4"></div>
+
+    <div class="cuadrado"></div>
+
+    <div class="bar bar1"></div>
+    <div class="bar bar2"></div>
+    <div class="bar bar3"></div>
+
+    <div class="inferior"></div>
+
+    <div class="texto">
+        <h1>BAUHAUS</h1>
+        <p>
+            A visual language for a new era.
+            Art, design and architecture
+            united in function and form.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
